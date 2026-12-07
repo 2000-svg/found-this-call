@@ -19,6 +19,17 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:'Rubik',sans-
 .wrap{max-width:560px;margin:0 auto;padding:0 18px}
 a{color:inherit}
 </style>
+<style>
+@media (min-width:900px){
+ .shell{max-width:1120px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:400px minmax(0,1fr);gap:44px;align-items:start}
+ .shell .wrap{max-width:none;padding:0}
+ .shell .side{position:sticky;top:0;padding-bottom:24px}
+ .chips{flex-wrap:wrap;overflow:visible;padding:18px 0 6px}
+ .shell .sec:first-child{margin-top:18px}
+ .hero{padding:26px 24px}
+ .tick{font-size:15px}
+}
+</style>
 </head>
 <body>
 <style>
@@ -41,7 +52,8 @@ h1{font-family:'Karantina',sans-serif;font-weight:700;font-size:76px;line-height
 .chip b{font-family:'Space Mono',monospace;margin-inline-start:6px;color:var(--cobalt)}
 </style>
 <div class="tick" aria-hidden="true"><span id="tk"></span></div>
-<div class="wrap">
+<div class="shell">
+<div class="wrap side">
   <header class="hero">
     <p class="handle">@found.this.call</p>
     <h1>כל הקישורים</h1>
@@ -86,6 +98,7 @@ h1{font-family:'Karantina',sans-serif;font-weight:700;font-size:76px;line-height
     <p>העמוד אוסף ומנגיש מידע שפורסם בגלוי. אין לנו קשר למארגנים, איננו מייצגים אותם ואיננו אחראים לתנאים, לדיוק המידע או לתוצאות. הקישורים מובילים לאתרים הרשמיים. תמיד בדקו שם את התנאים לפני שמגישים.</p>
     <p class="en">Updated daily. Calls drop off the list by themselves after their deadline. A new item goes in only after a human has checked and approved it. This page only curates publicly available information and is not affiliated with any organizer. Always check the official page before applying.</p>
   </footer>
+</div>
 </div>
 
 <script>
