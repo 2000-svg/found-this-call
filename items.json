@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-13",
  "items": [
   {
    "approved": true,
@@ -18,10 +18,107 @@
    "type": "תחרות",
    "typeEn": "Competition",
    "title": "Graphis New Talent Awards 2027",
-   "he": "ליוצרים וסטודנטים בתחילת הדרך. הגשה רגילה עד 26.1.2027, מועד סופי 9.2.2027.",
-   "en": "For early-career creatives and students. Regular entry until 26 Jan 2027, final deadline 9 Feb 2027.",
    "deadline": "2027-02-09",
-   "url": "https://graphis.com/competition/new-talent-awards-2027/info"
+   "url": "https://graphis.com/competition/new-talent-awards-2027/info",
+   "stub": true,
+   "place": "בינלאומי, אונליין",
+   "placeEn": "International, online",
+   "he": "",
+   "en": ""
+  },
+  {
+   "approved": true,
+   "topic": "res",
+   "type": "שהות אמן",
+   "typeEn": "Residency",
+   "title": "Seto Art Residency, Japan",
+   "he": "שלושה שבועות באקו, יפן, במימון מלא: טיסה, לינה, סטודיו ו-1,000 דולר. פתוח לאמנים מכל העולם, בני 18 ומעלה. דמי הגשה: 25 דולר.",
+   "en": "Three weeks in Akō, Japan. Covers airfare, lodging, studio and a $1,000 grant. Open to artists worldwide, 18+. Application fee: $25.",
+   "deadline": "2027-04-30",
+   "url": "https://saltroadstudio.com/application/"
+  },
+  {
+   "approved": true,
+   "stub": false,
+   "topic": "tech",
+   "type": "חידוש טק",
+   "typeEn": "Design tech",
+   "title": "Canva Cora",
+   "he": "מבקשים מ-Cora והיא בונה: מצגת, אתר, פוסטים או פוסטר, והכול נשאר ניתן לעריכה. זמין בחינם ובתוכנית Pro. בחינם יש מכסת קרדיטים מוגבלת.",
+   "en": "Ask Cora and it builds: a deck, a site, posts or a poster, and everything stays editable. Available on Free and Pro. The free plan has a limited credit allowance.",
+   "deadline": "",
+   "url": "https://www.canva.com/"
+  },
+  {
+   "approved": true,
+   "stub": true,
+   "topic": "res",
+   "type": "שהות אמן",
+   "typeEn": "Residency",
+   "title": "ren AiR Artist-in-Residence",
+   "place": "מרחוק, מכל מקום בעולם",
+   "placeEn": "Remote, anywhere",
+   "he": "",
+   "en": "",
+   "deadline": "2026-12-31",
+   "url": "https://www.ren.global/air"
+  },
+  {
+   "approved": true,
+   "stub": true,
+   "topic": "calls",
+   "type": "תוכנית קיץ",
+   "typeEn": "Summer program",
+   "title": "The Watermill Center Summer Program",
+   "place": "ניו יורק, ארה״ב (Water Mill)",
+   "placeEn": "Water Mill, New York, USA",
+   "he": "",
+   "en": "",
+   "deadline": "2026-12-22",
+   "url": "https://www.watermillcenter.org/summer"
+  },
+  {
+   "approved": true,
+   "stub": true,
+   "topic": "calls",
+   "type": "תחרות",
+   "typeEn": "Competition",
+   "title": "Farfield Mill Textile Competition: Lasting Threads",
+   "place": "סדברג, קמבריה, בריטניה",
+   "placeEn": "Sedbergh, Cumbria, UK",
+   "he": "",
+   "en": "",
+   "deadline": "2027-01-07",
+   "url": "https://www.farfieldmill.org/textile-competition"
+  },
+  {
+   "approved": true,
+   "stub": true,
+   "topic": "calls",
+   "type": "כנס",
+   "typeEn": "Conference",
+   "dl": "event",
+   "title": "תרבות בונה מקום 2026",
+   "place": "קמפוס בצלאל, ירושלים",
+   "placeEn": "Bezalel campus, Jerusalem",
+   "he": "",
+   "en": "",
+   "deadline": "2026-12-31",
+   "url": "https://tarbut.hamiffal.com/"
+  },
+  {
+   "approved": true,
+   "stub": true,
+   "topic": "calls",
+   "type": "פרס אמנות",
+   "typeEn": "Art prize",
+   "title": "IDEA Visual Arts Prize, Vila d'Amer",
+   "place": "ספרד, הגשה אונליין",
+   "placeEn": "Spain, apply online",
+   "he": "",
+   "en": "",
+   "deadline": "2027-01-10",
+   "url": "https://www.mundoarti.com/concursos/CCR5501/i-premio-internacional-de-artes-visuales-idea-vila-d-amer/"
   }
  ]
 }
