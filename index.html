@@ -167,7 +167,7 @@ function boot(ITEMS){
         a.appendChild(el("p","he",i.he)); a.appendChild(el("p","en",i.en));
       }
       var r=el("div","row"); var lab = i.days==null?"חדש":i.days===0?"היום האחרון":i.days===1?"נותר יום אחד":"נותרו "+i.days+" ימים";
-      var l=el("span","left"+((i.days!=null&&i.days<=7)?" soon":""),lab); var g=el("span","go","לפרטים ולהגשה ←");
+      var l=el("span","left"+((i.days!=null&&i.days<=7)?" soon":""),lab); var g=el("span","go",i.topic==="tech"?"לאתר הרשמי ←":"לפרטים ולהגשה ←");
       r.appendChild(l); r.appendChild(g); a.appendChild(r); li.appendChild(a); ul.appendChild(li);
     });
     sec.appendChild(ul); main.appendChild(sec);

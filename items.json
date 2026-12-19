@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-20",
  "items": [
   {
    "approved": true,
@@ -36,6 +36,18 @@
    "en": "Three weeks in Akō, Japan. Covers airfare, lodging, studio and a $1,000 grant. Open to artists worldwide, 18+. Application fee: $25.",
    "deadline": "2027-04-30",
    "url": "https://saltroadstudio.com/application/"
+  },
+  {
+   "approved": true,
+   "stub": false,
+   "topic": "tech",
+   "type": "חידוש טק",
+   "typeEn": "Design tech",
+   "title": "Google Nano Banana 3",
+   "he": "עורכים רק את מה שרוצים: בוחרים אובייקט אחד בתמונה ומשנים רק אותו. יש גם רקע שקוף, וסגנונות אישיים עם צבעים, גופנים ותמונות השראה. זמין באפליקציית Gemini מגיל 18, והמכסות משתנות לפי מנוי.",
+   "en": "Edit only what you want: select one object in an image and change just that. Also transparent backgrounds, and personal styles with colors, fonts and reference images. Available in the Gemini app from age 18, with limits that vary by plan.",
+   "deadline": "",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
   },
   {
    "approved": true,
