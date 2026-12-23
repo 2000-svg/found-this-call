@@ -104,7 +104,159 @@ h1{font-family:'Karantina',sans-serif;font-weight:700;font-size:76px;line-height
 
 <script>
 var TOPICS = [{"id": "soon", "he": "נסגר בקרוב", "en": "Closing soon", "g1": "#343432", "g2": "#0E0E0D"}, {"id": "calls", "he": "קולות קוראים", "en": "Open calls", "g1": "#3C46F0", "g2": "#5223E0"}, {"id": "res", "he": "שהות אמן", "en": "Art residency", "g1": "#B0127F", "g2": "#6A1AA8"}, {"id": "jobs", "he": "משרות והתמחות", "en": "Jobs & internships", "g1": "#C8200C", "g2": "#8E1A2B"}, {"id": "tech", "he": "חידושי טק", "en": "Design tech", "g1": "#FF9628", "g2": "#F05A0A"}];
-var ITEMS = [{"approved": true, "topic": "calls", "type": "תחרות", "typeEn": "Competition", "title": "Premio Marca Corona 2026–2027", "he": "לאמנים ולמעצבים בגילאי 18–34, מכל מדינה. ההגשה חינם. הזוכה מקבל 1,500 יורו ושהות אמן בחברה.", "en": "For artists and designers aged 18 to 34, any country. Free to enter. The winner gets €1,500 and an artist residency.", "deadline": "2027-01-11", "url": "https://www.galleriamarcacorona.com/en/marca-corona-2026-2027-award-open-call-for-young-artists-and-designers-under-35/"}, {"approved": true, "topic": "calls", "type": "תחרות", "typeEn": "Competition", "title": "Graphis New Talent Awards 2027", "deadline": "2027-02-09", "url": "https://graphis.com/competition/new-talent-awards-2027/info", "stub": true, "place": "בינלאומי, אונליין", "placeEn": "International, online", "he": "", "en": ""}, {"approved": true, "topic": "res", "type": "שהות אמן", "typeEn": "Residency", "title": "Seto Art Residency, Japan", "he": "שלושה שבועות באקו, יפן, במימון מלא: טיסה, לינה, סטודיו ו-1,000 דולר. פתוח לאמנים מכל העולם, בני 18 ומעלה. דמי הגשה: 25 דולר.", "en": "Three weeks in Akō, Japan. Covers airfare, lodging, studio and a $1,000 grant. Open to artists worldwide, 18+. Application fee: $25.", "deadline": "2027-04-30", "url": "https://saltroadstudio.com/application/"}, {"approved": true, "stub": false, "topic": "tech", "type": "חידוש טק", "typeEn": "Design tech", "title": "Google Nano Banana 3", "he": "עורכים רק את מה שרוצים: בוחרים אובייקט אחד בתמונה ומשנים רק אותו. יש גם רקע שקוף, וסגנונות אישיים עם צבעים, גופנים ותמונות השראה. זמין באפליקציית Gemini מגיל 18, והמכסות משתנות לפי מנוי.", "en": "Edit only what you want: select one object in an image and change just that. Also transparent backgrounds, and personal styles with colors, fonts and reference images. Available in the Gemini app from age 18, with limits that vary by plan.", "deadline": "", "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"}, {"approved": true, "stub": false, "topic": "tech", "type": "חידוש טק", "typeEn": "Design tech", "title": "Canva Cora", "he": "מבקשים מ-Cora והיא בונה: מצגת, אתר, פוסטים או פוסטר, והכול נשאר ניתן לעריכה. זמין בחינם ובתוכנית Pro. בחינם יש מכסת קרדיטים מוגבלת.", "en": "Ask Cora and it builds: a deck, a site, posts or a poster, and everything stays editable. Available on Free and Pro. The free plan has a limited credit allowance.", "deadline": "", "url": "https://www.canva.com/"}, {"approved": true, "stub": true, "topic": "res", "type": "שהות אמן", "typeEn": "Residency", "title": "ren AiR Artist-in-Residence", "place": "מרחוק, מכל מקום בעולם", "placeEn": "Remote, anywhere", "he": "", "en": "", "deadline": "2026-12-31", "url": "https://www.ren.global/air"}, {"approved": true, "stub": true, "topic": "calls", "type": "תחרות", "typeEn": "Competition", "title": "Farfield Mill Textile Competition: Lasting Threads", "place": "סדברג, קמבריה, בריטניה", "placeEn": "Sedbergh, Cumbria, UK", "he": "", "en": "", "deadline": "2027-01-07", "url": "https://www.farfieldmill.org/textile-competition"}, {"approved": true, "stub": true, "topic": "calls", "type": "כנס", "typeEn": "Conference", "dl": "event", "title": "תרבות בונה מקום 2026", "place": "קמפוס בצלאל, ירושלים", "placeEn": "Bezalel campus, Jerusalem", "he": "", "en": "", "deadline": "2026-12-31", "url": "https://tarbut.hamiffal.com/"}, {"approved": true, "stub": false, "topic": "calls", "type": "פרס אמנות", "typeEn": "Art prize", "title": "IDEA Visual Arts Prize, Vila d'Amer", "he": "אמנים בני 18 ומעלה, מכל לאום. מגישים יצירה אחת, ההגשה חינם. פרס ראשון 3,500 יורו, פרס שני 1,500 יורו. 20 פיינליסטים מציגים בתערוכה במרץ 2027.", "en": "Artists aged 18+, any nationality. Submit one work, free to apply. First prize €3,500, second prize €1,500. 20 finalists are exhibited in March 2027.", "deadline": "2027-01-10", "url": "https://www.mundoarti.com/concursos/CCR5501/i-premio-internacional-de-artes-visuales-idea-vila-d-amer/"}, {"approved": true, "stub": false, "topic": "calls", "type": "תערוכה", "typeEn": "Group show", "title": "מחוללים: בין אנלוגי לדיגיטלי", "he": "קול קורא לתערוכה קבוצתית בגלריה החדשה בטדי בירושלים, שנפתחת בינואר 2028. לאמנים, מעצבים ויוצרים. שולחים קובץ PDF אחד במייל. דמי הגשה לא צוינו.", "en": "A call for a group show in the new gallery at Teddy in Jerusalem, opening in January 2028. For artists, designers and creators. Send one PDF by email. No fee is stated.", "deadline": "2027-01-07", "url": "https://www.erev-rav.com/archives/63237"}, {"approved": true, "stub": false, "topic": "res", "type": "שהות אמן", "typeEn": "Residency", "title": "Artport Annual Program, Tel Aviv", "he": "שנה בתל אביב, מאוקטובר 2027 עד ספטמבר 2028: סטודיו, מלגה חודשית ותוכנית העשרה. לאמנים ישראלים באמנות חזותית. לא מיועד לסטודנטים. דמי הגשה לא צוינו.", "en": "A year in Tel Aviv, October 2027 to September 2028: a studio, a monthly stipend and an enrichment program. For Israeli visual artists. Not for students. No fee is stated.", "deadline": "2027-01-10", "url": "https://artport.art/news/open-call-27"}, {"approved": true, "stub": false, "topic": "tech", "type": "חידוש טק", "typeEn": "Design tech", "title": "Claude 3D Builds", "he": "מתארים אובייקט, וקלוד בונה לו מודל תלת-ממד. אפשר לבדוק אותו בסימולציית פיזיקה ובמבחן עומס, ולייצא STL או 3MF להדפסה. זמין בבטא למנויי Pro, Max ו-Ultra. עיצוב אחד צורך יותר מהמכסה משיחה רגילה.", "en": "Describe an object and Claude builds a 3D model. Test it with a physics simulation and a stress test, and export STL or 3MF for printing. In beta on Pro, Max and Ultra. One design uses more of your plan than a typical chat.", "deadline": "", "url": "https://claude.com/blog/claude-3d-builds"}];
+var ITEMS = [
+  {
+    "approved": true,
+    "topic": "calls",
+    "type": "תחרות",
+    "typeEn": "Competition",
+    "title": "Premio Marca Corona 2026–2027",
+    "he": "לאמנים ולמעצבים בגילאי 18–34, מכל מדינה. ההגשה חינם. הזוכה מקבל 1,500 יורו ושהות אמן בחברה.",
+    "en": "For artists and designers aged 18 to 34, any country. Free to enter. The winner gets €1,500 and an artist residency.",
+    "deadline": "2027-01-11",
+    "url": "https://www.galleriamarcacorona.com/en/marca-corona-2026-2027-award-open-call-for-young-artists-and-designers-under-35/"
+  },
+  {
+    "approved": true,
+    "topic": "calls",
+    "type": "תחרות",
+    "typeEn": "Competition",
+    "title": "Graphis New Talent Awards 2027",
+    "deadline": "2027-02-09",
+    "url": "https://graphis.com/competition/new-talent-awards-2027/info",
+    "stub": true,
+    "place": "בינלאומי, אונליין",
+    "placeEn": "International, online",
+    "he": "",
+    "en": ""
+  },
+  {
+    "approved": true,
+    "topic": "res",
+    "type": "שהות אמן",
+    "typeEn": "Residency",
+    "title": "Seto Art Residency, Japan",
+    "he": "שלושה שבועות באקו, יפן, במימון מלא: טיסה, לינה, סטודיו ו-1,000 דולר. פתוח לאמנים מכל העולם, בני 18 ומעלה. דמי הגשה: 25 דולר.",
+    "en": "Three weeks in Akō, Japan. Covers airfare, lodging, studio and a $1,000 grant. Open to artists worldwide, 18+. Application fee: $25.",
+    "deadline": "2027-04-30",
+    "url": "https://saltroadstudio.com/application/"
+  },
+  {
+    "approved": true,
+    "stub": false,
+    "topic": "tech",
+    "type": "חידוש טק",
+    "typeEn": "Design tech",
+    "title": "Google Nano Banana 3",
+    "he": "עורכים רק את מה שרוצים: בוחרים אובייקט אחד בתמונה ומשנים רק אותו. יש גם רקע שקוף, וסגנונות אישיים עם צבעים, גופנים ותמונות השראה. זמין באפליקציית Gemini מגיל 18, והמכסות משתנות לפי מנוי.",
+    "en": "Edit only what you want: select one object in an image and change just that. Also transparent backgrounds, and personal styles with colors, fonts and reference images. Available in the Gemini app from age 18, with limits that vary by plan.",
+    "deadline": "",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+  },
+  {
+    "approved": true,
+    "stub": false,
+    "topic": "tech",
+    "type": "חידוש טק",
+    "typeEn": "Design tech",
+    "title": "Canva Cora",
+    "he": "מבקשים מ-Cora והיא בונה: מצגת, אתר, פוסטים או פוסטר, והכול נשאר ניתן לעריכה. זמין בחינם ובתוכנית Pro. בחינם יש מכסת קרדיטים מוגבלת.",
+    "en": "Ask Cora and it builds: a deck, a site, posts or a poster, and everything stays editable. Available on Free and Pro. The free plan has a limited credit allowance.",
+    "deadline": "",
+    "url": "https://www.canva.com/"
+  },
+  {
+    "approved": true,
+    "stub": true,
+    "topic": "res",
+    "type": "שהות אמן",
+    "typeEn": "Residency",
+    "title": "ren AiR Artist-in-Residence",
+    "place": "מרחוק, מכל מקום בעולם",
+    "placeEn": "Remote, anywhere",
+    "he": "",
+    "en": "",
+    "deadline": "2026-12-31",
+    "url": "https://www.ren.global/air"
+  },
+  {
+    "approved": true,
+    "stub": false,
+    "topic": "calls",
+    "type": "תחרות",
+    "typeEn": "Competition",
+    "title": "Farfield Mill Textile Competition: Lasting Threads",
+    "place": "סדברג, קמבריה, בריטניה",
+    "placeEn": "Sedbergh, Cumbria, UK",
+    "he": "מעל גיל 16, מכל העולם, כולל ישראלים. הגשה: 20 ליש״ט לעבודה. פרס ראשון 750 ליש״ט, שני 500, שלישי 250. תערוכה באביב 2027. עבודה עד 80×120 ס״מ, דו־ממדיות ממוסגרות.",
+    "en": "Over 16, worldwide, Israelis can apply. Entry: £20 per work. First prize £750, second £500, third £250. Exhibition in spring 2027. Work up to 80×120 cm, 2D works framed.",
+    "deadline": "2027-01-07",
+    "url": "https://www.farfieldmill.org/textile-competition"
+  },
+  {
+    "approved": true,
+    "stub": true,
+    "topic": "calls",
+    "type": "כנס",
+    "typeEn": "Conference",
+    "dl": "event",
+    "title": "תרבות בונה מקום 2026",
+    "place": "קמפוס בצלאל, ירושלים",
+    "placeEn": "Bezalel campus, Jerusalem",
+    "he": "",
+    "en": "",
+    "deadline": "2026-12-31",
+    "url": "https://tarbut.hamiffal.com/"
+  },
+  {
+    "approved": true,
+    "stub": false,
+    "topic": "calls",
+    "type": "פרס אמנות",
+    "typeEn": "Art prize",
+    "title": "IDEA Visual Arts Prize, Vila d'Amer",
+    "he": "אמנים בני 18 ומעלה, מכל לאום. מגישים יצירה אחת, ההגשה חינם. פרס ראשון 3,500 יורו, פרס שני 1,500 יורו. 20 פיינליסטים מציגים בתערוכה במרץ 2027.",
+    "en": "Artists aged 18+, any nationality. Submit one work, free to apply. First prize €3,500, second prize €1,500. 20 finalists are exhibited in March 2027.",
+    "deadline": "2027-01-10",
+    "url": "https://www.mundoarti.com/concursos/CCR5501/i-premio-internacional-de-artes-visuales-idea-vila-d-amer/"
+  },
+  {
+    "approved": true,
+    "stub": false,
+    "topic": "calls",
+    "type": "תערוכה",
+    "typeEn": "Group show",
+    "title": "מחוללים: בין אנלוגי לדיגיטלי",
+    "he": "קול קורא לתערוכה קבוצתית בגלריה החדשה בטדי בירושלים, שנפתחת בינואר 2028. לאמנים, מעצבים ויוצרים. שולחים קובץ PDF אחד במייל. דמי הגשה לא צוינו.",
+    "en": "A call for a group show in the new gallery at Teddy in Jerusalem, opening in January 2028. For artists, designers and creators. Send one PDF by email. No fee is stated.",
+    "deadline": "2027-01-07",
+    "url": "https://www.erev-rav.com/archives/63237"
+  },
+  {
+    "approved": true,
+    "stub": false,
+    "topic": "res",
+    "type": "שהות אמן",
+    "typeEn": "Residency",
+    "title": "Artport Annual Program, Tel Aviv",
+    "he": "שנה בתל אביב, מאוקטובר 2027 עד ספטמבר 2028: סטודיו, מלגה חודשית ותוכנית העשרה. לאמנים ישראלים באמנות חזותית. לא מיועד לסטודנטים. דמי הגשה לא צוינו.",
+    "en": "A year in Tel Aviv, October 2027 to September 2028: a studio, a monthly stipend and an enrichment program. For Israeli visual artists. Not for students. No fee is stated.",
+    "deadline": "2027-01-10",
+    "url": "https://artport.art/news/open-call-27"
+  },
+  {
+    "approved": true,
+    "stub": false,
+    "topic": "tech",
+    "type": "חידוש טק",
+    "typeEn": "Design tech",
+    "title": "Claude 3D Builds",
+    "he": "מתארים אובייקט, וקלוד בונה לו מודל תלת-ממד. אפשר לבדוק אותו בסימולציית פיזיקה ובמבחן עומס, ולייצא STL או 3MF להדפסה. זמין בבטא למנויי Pro, Max ו-Ultra. עיצוב אחד צורך יותר מהמכסה משיחה רגילה.",
+    "en": "Describe an object and Claude builds a 3D model. Test it with a physics simulation and a stress test, and export STL or 3MF for printing. In beta on Pro, Max and Ultra. One design uses more of your plan than a typical chat.",
+    "deadline": "",
+    "url": "https://claude.com/blog/claude-3d-builds"
+  }
+];
 var ICONS = {"soon": "\u003csvg width=\"104\" height=\"104\" viewBox=\"-12 -12 224 224\" style=\"overflow:visible\">\u003cg transform=\"rotate(0 100 100)\">\u003cpath transform=\"translate(-3 -3)\" d=\"M55 40H145C145 70 112 88 112 100C112 112 145 130 145 160H55C55 130 88 112 88 100C88 88 55 70 55 40Z\" fill=\"#FFE600\" stroke=\"#FFE600\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\u003cpath transform=\"translate(3 3)\" d=\"M55 40H145C145 70 112 88 112 100C112 112 145 130 145 160H55C55 130 88 112 88 100C88 88 55 70 55 40Z\" fill=\"none\" stroke=\"#1B1B1A\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\u003c/g>\u003c/svg>", "calls": "\u003csvg width=\"104\" height=\"104\" viewBox=\"-12 -12 224 224\" style=\"overflow:visible\">\u003cg transform=\"rotate(0 100 100)\">\u003cpath transform=\"translate(-3 -3)\" d=\"M40 85L65 85L120 50V150L88 130L95 152H73L65 115H40Z\" fill=\"#FFE600\" stroke=\"#FFE600\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\u003cpath transform=\"translate(-3 -3)\" d=\"M140 78Q154 100 140 122 M156 62Q184 100 156 138\" fill=\"none\" stroke=\"#FFE600\" stroke-width=\"7\" stroke-linecap=\"round\"/>\u003cpath transform=\"translate(3 3)\" d=\"M40 85L65 85L120 50V150L88 130L95 152H73L65 115H40Z\" fill=\"none\" stroke=\"#1B1B1A\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\u003cpath transform=\"translate(3 3)\" d=\"M140 78Q154 100 140 122 M156 62Q184 100 156 138\" fill=\"none\" stroke=\"#1B1B1A\" stroke-width=\"2.2\" stroke-linecap=\"round\"/>\u003c/g>\u003c/svg>", "res": "\u003csvg width=\"104\" height=\"104\" viewBox=\"-12 -12 224 224\" style=\"overflow:visible\">\u003cg transform=\"rotate(0 100 100)\">\u003cpath transform=\"translate(-3 -3)\" d=\"M28 102L100 40L172 102H155V160H116V120H84V160H45V102Z\" fill=\"#FFE600\" stroke=\"#FFE600\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\u003cpath transform=\"translate(3 3)\" d=\"M28 102L100 40L172 102H155V160H116V120H84V160H45V102Z\" fill=\"none\" stroke=\"#1B1B1A\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\u003c/g>\u003c/svg>", "jobs": "\u003csvg width=\"104\" height=\"104\" viewBox=\"-12 -12 224 224\" style=\"overflow:visible\">\u003cg transform=\"rotate(0 100 100)\">\u003cpath transform=\"translate(-3 -3)\" d=\"M42 62H72V48Q72 40 80 40H120Q128 40 128 48V62H158Q170 62 170 74V148Q170 160 158 160H42Q30 160 30 148V74Q30 62 42 62Z\" fill=\"#FFE600\" stroke=\"#FFE600\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\u003cpath transform=\"translate(3 3)\" d=\"M42 62H72V48Q72 40 80 40H120Q128 40 128 48V62H158Q170 62 170 74V148Q170 160 158 160H42Q30 160 30 148V74Q30 62 42 62Z\" fill=\"none\" stroke=\"#1B1B1A\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\u003cpath transform=\"translate(3 3)\" d=\"M84 62V52H116V62 M30 102H90 M110 102H170 M90 94H110V114H90Z\" fill=\"none\" stroke=\"#1B1B1A\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\u003c/g>\u003c/svg>", "tech": "\u003csvg width=\"104\" height=\"104\" viewBox=\"-12 -12 224 224\" style=\"overflow:visible\">\u003cg transform=\"rotate(0 100 100)\">\u003cpath transform=\"translate(-3 -3)\" d=\"M118.9 107.7L170.7 159.3L159.3 170.7L107.7 118.9A45 45 0 1 1 118.9 107.7Z\" fill=\"#1B2FE6\" stroke=\"#1B2FE6\" stroke-width=\"5\" stroke-linejoin=\"round\"/>\u003cpath transform=\"translate(3 3)\" d=\"M118.9 107.7L170.7 159.3L159.3 170.7L107.7 118.9A45 45 0 1 1 118.9 107.7Z\" fill=\"none\" stroke=\"#1B1B1A\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>\u003c/g>\u003c/svg>"};
 /* To add a call: append one object to ITEMS (topic, type, typeEn, title, he, en, deadline, url).
    deadline = the last day to apply (YYYY-MM-DD), exactly as on the organizer's page.
