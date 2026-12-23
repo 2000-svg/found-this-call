@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "items": [
   {
    "approved": true,
@@ -79,20 +79,6 @@
    "approved": true,
    "stub": true,
    "topic": "calls",
-   "type": "תוכנית קיץ",
-   "typeEn": "Summer program",
-   "title": "The Watermill Center Summer Program",
-   "place": "ניו יורק, ארה״ב (Water Mill)",
-   "placeEn": "Water Mill, New York, USA",
-   "he": "",
-   "en": "",
-   "deadline": "2026-12-22",
-   "url": "https://www.watermillcenter.org/summer"
-  },
-  {
-   "approved": true,
-   "stub": true,
-   "topic": "calls",
    "type": "תחרות",
    "typeEn": "Competition",
    "title": "Farfield Mill Textile Competition: Lasting Threads",
@@ -120,17 +106,51 @@
   },
   {
    "approved": true,
-   "stub": true,
+   "stub": false,
    "topic": "calls",
    "type": "פרס אמנות",
    "typeEn": "Art prize",
    "title": "IDEA Visual Arts Prize, Vila d'Amer",
-   "place": "ספרד, הגשה אונליין",
-   "placeEn": "Spain, apply online",
-   "he": "",
-   "en": "",
+   "he": "אמנים בני 18 ומעלה, מכל לאום. מגישים יצירה אחת, ההגשה חינם. פרס ראשון 3,500 יורו, פרס שני 1,500 יורו. 20 פיינליסטים מציגים בתערוכה במרץ 2027.",
+   "en": "Artists aged 18+, any nationality. Submit one work, free to apply. First prize €3,500, second prize €1,500. 20 finalists are exhibited in March 2027.",
    "deadline": "2027-01-10",
    "url": "https://www.mundoarti.com/concursos/CCR5501/i-premio-internacional-de-artes-visuales-idea-vila-d-amer/"
+  },
+  {
+   "approved": true,
+   "stub": false,
+   "topic": "calls",
+   "type": "תערוכה",
+   "typeEn": "Group show",
+   "title": "מחוללים: בין אנלוגי לדיגיטלי",
+   "he": "קול קורא לתערוכה קבוצתית בגלריה החדשה בטדי בירושלים, שנפתחת בינואר 2028. לאמנים, מעצבים ויוצרים. שולחים קובץ PDF אחד במייל. דמי הגשה לא צוינו.",
+   "en": "A call for a group show in the new gallery at Teddy in Jerusalem, opening in January 2028. For artists, designers and creators. Send one PDF by email. No fee is stated.",
+   "deadline": "2027-01-07",
+   "url": "https://www.erev-rav.com/archives/63237"
+  },
+  {
+   "approved": true,
+   "stub": false,
+   "topic": "res",
+   "type": "שהות אמן",
+   "typeEn": "Residency",
+   "title": "Artport Annual Program, Tel Aviv",
+   "he": "שנה בתל אביב, מאוקטובר 2027 עד ספטמבר 2028: סטודיו, מלגה חודשית ותוכנית העשרה. לאמנים ישראלים באמנות חזותית. לא מיועד לסטודנטים. דמי הגשה לא צוינו.",
+   "en": "A year in Tel Aviv, October 2027 to September 2028: a studio, a monthly stipend and an enrichment program. For Israeli visual artists. Not for students. No fee is stated.",
+   "deadline": "2027-01-10",
+   "url": "https://artport.art/news/open-call-27"
+  },
+  {
+   "approved": true,
+   "stub": false,
+   "topic": "tech",
+   "type": "חידוש טק",
+   "typeEn": "Design tech",
+   "title": "Claude 3D Builds",
+   "he": "מתארים אובייקט, וקלוד בונה לו מודל תלת-ממד. אפשר לבדוק אותו בסימולציית פיזיקה ובמבחן עומס, ולייצא STL או 3MF להדפסה. זמין בבטא למנויי Pro, Max ו-Ultra. עיצוב אחד צורך יותר מהמכסה משיחה רגילה.",
+   "en": "Describe an object and Claude builds a 3D model. Test it with a physics simulation and a stress test, and export STL or 3MF for printing. In beta on Pro, Max and Ultra. One design uses more of your plan than a typical chat.",
+   "deadline": "",
+   "url": "https://claude.com/blog/claude-3d-builds"
   }
  ]
 }
