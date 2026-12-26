@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "items": [
     {
       "approved": true,
@@ -151,6 +151,20 @@
       "en": "Describe an object and Claude builds a 3D model. Test it with a physics simulation and a stress test, and export STL or 3MF for printing. In beta on Pro, Max and Ultra. One design uses more of your plan than a typical chat.",
       "deadline": "",
       "url": "https://claude.com/blog/claude-3d-builds"
+    },
+    {
+      "approved": true,
+      "stub": false,
+      "topic": "calls",
+      "type": "תחרות",
+      "typeEn": "Competition",
+      "title": "iF Design Student Award 2027",
+      "place": "בינלאומי, אונליין",
+      "placeEn": "International, online",
+      "he": "סטודנטים כעת או בוגרים עד שנתיים אחורה, לבד או בצוות של עד ארבעה. לא צוינה הגבלת מדינה. ההגשה חינם. קרן פרסים משותפת, ואירוע זוכים בניו יורק ביוני 2027. מגישים רעיון עיצוב לאתגרים חברתיים וסביבתיים, עם תמונה של תעודת סטודנט.",
+      "en": "Current students or graduates up to two years ago, alone or in a team of up to four. No country restriction stated. Free to enter. A shared prize fund and a winners event in New York in June 2027. Submit a design concept for social and environmental challenges, with a photo of your student ID.",
+      "deadline": "2027-02-03",
+      "url": "https://ifdesign.com/en/if-design-student-award"
     }
   ]
 }
